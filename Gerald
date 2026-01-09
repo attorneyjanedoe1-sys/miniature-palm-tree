@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>McAuley & Co. Limited</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #004aad, #007bff);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3.5em;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.4em;
+            margin: 10px 0 0;
+        }
+        nav {
+            background-color: #343a40;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        nav a {
+            color: white;
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        nav a:hover {
+            color: #007bff;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #004aad;
+            border-bottom: 3px solid #007bff;
+            padding-bottom: 10px;
+        }
+        .founders {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-top: 30px;
+            justify-content: center;
+        }
+        .founder {
+            text-align: center;
+            max-width: 300px;
+        }
+        .founder img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid #007bff;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .service-card {
+            background: #f1f3f5;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        .contact-info {
+            background: #004aad;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 30px;
+        }
+        footer {
+            background-color: #343a40;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5em; }
+            nav a { display: block; margin: 10px 0; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>McAuley & Co. Limited</h1>
+        <p>A Family-Owned Business | Founded by Gerald McAuley & Mary Elizabeth</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Our Services</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container" id="home">
+        <h2>Welcome to McAuley & Co. Limited</h2>
+        <p>We are a proudly Nigerian family-owned company based in Lagos, dedicated to delivering excellence, integrity, and innovative solutions to our clients. Founded by <strong>Gerald McAuley</strong> and his wife <strong>Mary Elizabeth</strong>, we combine international expertise with local understanding to serve you better.</p>
+        <p>Whether you're a small business or a large corporation, we are committed to helping you succeed.</p>
+    </div>
+
+    <div class="container" id="about">
+        <h2>About Us</h2>
+        <p>McAuley & Co. Limited was established with a vision to provide reliable, high-quality services tailored to the needs of businesses and individuals in Nigeria and beyond.</p>
+
+        <div class="founders">
+            <div class="founder">
+                <!-- You can replace these placeholder URLs with real photos later -->
+                <img src="https://via.placeholder.com/200?text=Gerald+McAuley" alt="Gerald McAuley">
+                <h3>Gerald McAuley</h3>
+                <p><strong>Founder & CEO</strong><br>With decades of experience in business management and strategy, Gerald leads the company with vision and determination.</p>
+            </div>
+            <div class="founder">
+                <img src="https://via.placeholder.com/200?text=Mary+Elizabeth" alt="Mary Elizabeth">
+                <h3>Mary Elizabeth</h3>
+                <p><strong>Co-Founder & Director of Operations</strong><br>Mary Elizabeth ensures smooth day-to-day operations and maintains our high standards of customer care and excellence.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="container" id="services">
+        <h2>Our Services</h2>
+        <p>We offer professional services customized to your needs. Some of our key areas include:</p>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <h3>Business Consulting</h3>
+                <p>Strategic planning, market entry support, and operational efficiency improvement for businesses in Nigeria.</p>
+            </div>
+            <div class="service-card">
+                <h3>Import & Export Support</h3>
+                <p>Logistics, customs clearance, and trade compliance assistance for seamless international trade.</p>
+            </div>
+            <div class="service-card">
+                <h3>Project Management</h3>
+                <p>End-to-end project delivery with expert oversight, on time and within budget.</p>
+            </div>
+        </div>
+        <p><em>(Tell me exactly what your company does, and I can replace these with your real services!)</em></p>
+    </div>
+
+    <div class="container" id="contact">
+        <h2>Contact Us</h2>
+        <p>We'd love to hear from you. Get in touch today!</p>
+
+        <div class="contact-info">
+            <p><strong>Email:</strong> info@mcauleyandco.com</p>
+            <p><strong>Phone/WhatsApp:</strong> +234 XXX XXX XXXX (update with your real number)</p>
+            <p><strong>Office Address:</strong> [Your Street Address], Lagos, Nigeria</p>
+            <p><strong>Business Hours:</strong> Monday – Friday: 9:00 AM – 5:00 PM</p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 McAuley & Co. Limited. All rights reserved. | Lagos, Nigeria
+    </footer>
+</body>
+</html>
